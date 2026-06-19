@@ -1,0 +1,439 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Trà Sữa Thực Chiến · WAO Barista x Học viện Concepts</title>
+<meta name="description" content="Landing page tương tác cho khóa Trà Sữa Thực Chiến: 3 ngày, 6 buổi, 19 món, 3 chuyên gia. Đăng ký qua Học viện WAO Barista."/>
+<style>
+:root {
+  --navy:#0b2746; --navy2:#071a30; --gold:#e09a22; --gold2:#f3c56a;
+  --cream:#fff7ea; --paper:#ffffff; --ink:#172033; --muted:#667085;
+  --line:#e7d5b6; --green:#147a54; --red:#b42318; --soft:#f9efd8;
+  --shadow:0 18px 50px rgba(11,39,70,.16); --radius:24px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:linear-gradient(135deg,#fffaf2,#f6ead4 45%,#eef5ff);line-height:1.55}
+a{color:inherit}
+.container{width:min(1160px,92vw);margin:auto}
+.topbar{position:sticky;top:0;z-index:50;background:rgba(7,26,48,.92);backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.12);color:white}
+.topbar .inner{height:68px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:900}
+.logo{width:42px;height:42px;border-radius:14px;background:radial-gradient(circle at 25% 20%,#fff 0 14%,#f3c56a 15% 42%,#e09a22 43% 72%,#0b2746 73%);box-shadow:0 10px 24px rgba(0,0,0,.25)}
+.nav{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.nav a{text-decoration:none;font-size:13px;font-weight:800;opacity:.9;padding:8px 10px;border-radius:999px}
+.nav a:hover{background:rgba(255,255,255,.12)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;text-decoration:none;border-radius:999px;padding:13px 18px;font-weight:950;cursor:pointer;background:var(--gold);color:#08192d;box-shadow:0 10px 22px rgba(224,154,34,.28)}
+.btn.secondary{background:white;color:var(--navy);border:1px solid #e8d7b7;box-shadow:none}
+.btn.dark{background:var(--navy);color:white}
+.btn.ghost{background:transparent;color:white;border:1px solid rgba(255,255,255,.32);box-shadow:none}
+.hero{position:relative;overflow:hidden;background:linear-gradient(135deg,var(--navy2),var(--navy) 52%,#183f68);color:white;padding:78px 0 54px}
+.hero:before{content:"";position:absolute;right:-110px;top:-130px;width:390px;height:390px;border-radius:50%;background:radial-gradient(circle,rgba(243,197,106,.42),rgba(243,197,106,0) 68%)}
+.hero:after{content:"";position:absolute;left:-170px;bottom:-220px;width:480px;height:480px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.14),rgba(255,255,255,0) 70%)}
+.heroGrid{position:relative;display:grid;grid-template-columns:1.12fr .88fr;gap:34px;align-items:center}
+.kicker{color:var(--gold2);font-size:13px;text-transform:uppercase;letter-spacing:.14em;font-weight:950}
+h1{font-size:clamp(38px,6vw,78px);line-height:.94;margin:14px 0 16px;letter-spacing:-.045em}
+.lead{font-size:clamp(17px,2vw,22px);color:#eaf2ff;max-width:760px}
+.heroBullets{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:24px 0}
+.metric{border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.08);border-radius:22px;padding:16px}
+.metric b{display:block;font-size:30px;color:var(--gold2);line-height:1}
+.metric span{font-size:13px;color:#e8edf7;font-weight:800}
+.heroCard{background:#fff;color:var(--ink);border-radius:30px;padding:24px;box-shadow:var(--shadow);border:1px solid rgba(255,255,255,.42)}
+.qrWrap{display:flex;gap:16px;align-items:center;margin-top:18px;background:#fff8ec;border:1px solid #f0d49a;border-radius:20px;padding:14px}
+.qr{width:122px;height:122px;background:white;border-radius:16px;padding:8px}
+.qr img{width:100%;height:100%}
+.badgeRow{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}
+.badge{display:inline-flex;align-items:center;gap:6px;background:#fff2d4;color:#5d3b00;border:1px solid #efd189;border-radius:999px;padding:7px 10px;font-size:12px;font-weight:950}
+.section{padding:52px 0}
+.section.alt{background:rgba(255,255,255,.48)}
+.secHead{display:flex;justify-content:space-between;gap:24px;align-items:end;margin-bottom:22px}
+.secHead h2{font-size:clamp(28px,4vw,46px);line-height:1.05;margin:6px 0 0;letter-spacing:-.035em}
+.secHead p{max-width:520px;color:var(--muted);margin:0}
+.grid{display:grid;gap:18px}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow)}
+.card h3{margin:0 0 10px;font-size:22px}
+.card p{color:#46546a}
+.problem{border-left:6px solid var(--red)}
+.solution{border-left:6px solid var(--green)}
+.check{list-style:none;padding:0;margin:12px 0 0}
+.check li{padding:9px 0;border-bottom:1px dashed #ead6af}
+.check li:before{content:"✓";display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;background:#e8f7ef;color:var(--green);font-weight:950;margin-right:8px}
+.timeline{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}
+.dayCard{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 12px 30px rgba(11,39,70,.08)}
+.dayCard .top{background:var(--navy);color:white;padding:14px;font-weight:950}
+.dayCard .body{padding:14px}
+.dayCard ul{padding-left:19px;margin:8px 0;color:#475467;font-size:14px}
+.tools{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.tool{background:linear-gradient(180deg,#fff,#fff8eb);border:1px solid var(--line);padding:16px;border-radius:18px;font-weight:850}
+.teacher{display:grid;grid-template-columns:92px 1fr;gap:16px;align-items:center}
+.avatar{width:92px;height:92px;border-radius:22px;background:linear-gradient(135deg,#e7a744,#fff2cf);display:flex;align-items:center;justify-content:center;font-size:36px;font-weight:950;color:#0b2746;border:1px solid #e2c171}
+.teacher small{display:block;color:var(--gold);font-weight:950;margin:2px 0 6px}
+.accordion details{background:white;border:1px solid var(--line);border-radius:18px;margin:10px 0;overflow:hidden}
+.accordion summary{cursor:pointer;padding:16px 18px;font-weight:950;color:#0b2746}
+.accordion .inside{padding:0 18px 18px;color:#475467}
+.calcBox{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+label{font-weight:850;font-size:13px;color:#334155}
+input,textarea,select{width:100%;border:1px solid #d8c5a2;border-radius:14px;padding:12px;margin-top:6px;font:inherit;background:#fffaf2}
+textarea{min-height:92px;resize:vertical}
+.result{margin-top:14px;padding:16px;border-radius:18px;background:#eaf8f0;border:1px solid #b7e4c7;color:#0f5132;font-weight:950}
+.quizQ{background:white;border:1px solid var(--line);border-radius:18px;padding:16px;margin:12px 0}
+.quizQ label{display:block;font-size:15px;font-weight:700;margin:7px 0;color:#344054}
+.feedback{font-weight:900;margin-top:8px}
+.good{color:var(--green)} .bad{color:var(--red)}
+.copyBox{position:relative;background:#0f2036;color:#eaf2ff;border-radius:22px;padding:20px;min-height:210px}
+.copyBox pre{white-space:pre-wrap;font-family:inherit;font-size:15px;margin:0}
+.copyBox .copyBtn{position:absolute;right:14px;top:14px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.tab{border:1px solid var(--line);background:white;border-radius:999px;padding:10px 14px;cursor:pointer;font-weight:950}
+.tab.active{background:var(--navy);color:white}
+.tabPanel{display:none} .tabPanel.active{display:block}
+.ctaBand{background:linear-gradient(135deg,var(--navy2),var(--navy));color:white;border-radius:34px;padding:34px;display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center;box-shadow:var(--shadow)}
+.ctaBand h2{margin:0 0 8px;font-size:38px;line-height:1.05}
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:60;background:rgba(7,26,48,.94);color:white;border-top:1px solid rgba(255,255,255,.12);backdrop-filter:blur(10px)}
+.sticky .inner{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:10px 0}
+.admin{margin-top:14px;background:#f8fafc;border:1px dashed #b6c2d1;border-radius:18px;padding:14px}
+.footer{padding:38px 0 84px;background:#061629;color:#cbd5e1}
+.footer b{color:white}
+.priceGrid{display:grid;grid-template-columns:1.1fr repeat(3,1fr);gap:14px}
+.priceCard{background:#fff;border:1px solid var(--line);border-radius:22px;padding:22px;box-shadow:0 12px 30px rgba(11,39,70,.08)}
+.priceCard.main{background:linear-gradient(135deg,#0b2746,#143b62);color:white;border-color:rgba(255,255,255,.18)}
+.priceCard .label{font-size:12px;text-transform:uppercase;letter-spacing:.12em;font-weight:950;color:var(--gold)}
+.priceCard.main .label{color:var(--gold2)}
+.priceCard .price{font-size:34px;font-weight:950;letter-spacing:-.03em;margin:6px 0}
+.priceCard .save{font-weight:950;color:var(--green)}
+.priceCard.main .save{color:#f3c56a}
+.priceNote{margin-top:14px;color:#667085;font-size:14px}
+@media(max-width:980px){.priceGrid{grid-template-columns:1fr}}
+
+@media(max-width:980px){
+  .nav{display:none} .heroGrid,.g2,.g3,.g4,.timeline,.tools,.calcBox,.ctaBand{grid-template-columns:1fr}
+  .heroBullets{grid-template-columns:1fr} .secHead{display:block} .sticky .inner{align-items:flex-start;flex-direction:column}
+  .teacher{grid-template-columns:1fr} .avatar{width:72px;height:72px}
+}
+@media print{
+  .topbar,.sticky,.btn,.admin{display:none!important} body{background:white} .card,.heroCard,.dayCard{box-shadow:none} .section{padding:24px 0} .hero{padding:32px 0;color:#111;background:white} .heroGrid{grid-template-columns:1fr} .heroCard{border:1px solid #ddd}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="container inner">
+    <div class="brand"><div class="logo"></div><div><div style="font-size:13px;color:#f3c56a">WAO Barista x Học viện Concepts</div><div>Trà Sữa Thực Chiến</div></div></div>
+    <nav class="nav">
+      <a href="#doi-tuong">Ai nên học?</a><a href="#lo-trinh">Lộ trình</a><a href="#hoc-phi">Học phí</a><a href="#giang-vien">Giảng viên</a><a href="#kiem-tra">Kiểm tra nhanh</a><a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn" href="https://www.waobarista.com/tra-sua-thuc-chien" target="_blank" rel="noopener">Đăng ký ngay</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container heroGrid">
+    <div>
+      <div class="kicker">Khóa thực chiến 3 ngày / 6 buổi</div>
+      <h1>Muốn mở quán trà sữa nhưng không biết bắt đầu từ đâu?</h1>
+      <p class="lead">Sau 3 ngày học thực chiến, bạn biết chọn mặt bằng đúng, pha được <b>19 món có thể ra quầy</b>, xây menu 15–20 món và tính được cần bán bao nhiêu ly/ngày để quán sống được.</p>
+      <div class="heroBullets">
+        <div class="metric"><b>19</b><span>món thực hành: 6 trà sữa · 10 trà trái cây · 3 matcha</span></div>
+        <div class="metric"><b>6</b><span>buổi học từ thị trường, menu, pha chế đến tài chính</span></div>
+        <div class="metric"><b>3</b><span>chuyên gia: pha chế · mặt bằng · vận hành chuỗi</span></div>
+      </div>
+      <div class="badgeRow">
+        <span class="badge">Checklist 5 yếu tố sống còn</span>
+        <span class="badge">Form persona</span>
+        <span class="badge">Bảng ủ trà</span>
+        <span class="badge">Bảng tính cost</span>
+        <span class="badge">Form P&L cơ bản</span>
+      </div>
+      <p>
+        <a class="btn" href="https://www.waobarista.com/tra-sua-thuc-chien" target="_blank" rel="noopener">Đăng ký qua WAO Barista</a>
+        <a class="btn ghost" href="#lo-trinh">Xem lộ trình học</a>
+      </p>
+    </div>
+    <aside class="heroCard">
+      <div class="kicker" style="color:var(--gold)">Điểm khác biệt</div>
+      <h2 style="margin:8px 0 10px;font-size:30px;line-height:1.08">Không chỉ học pha chế. Học cách mở quán có mô hình.</h2>
+      <ul class="check">
+        <li>Biết khách hàng là ai trước khi làm menu.</li>
+        <li>Biết chọn điểm bán bằng 4T: Tập trung, Tầm nhìn, Tiếp cận, Tính chất.</li>
+        <li>Biết tính cost, giá bán, P&L và điểm hòa vốn.</li>
+        <li>Biết setup quầy bar, 5S và huấn luyện nhân viên.</li>
+      </ul>
+      <div class="qrWrap">
+        <div class="qr"><img alt="QR đăng ký khóa Trà Sữa Thực Chiến" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAZoAAAGaAQAAAAAefbjOAAADCUlEQVR4nO2cTW7bMBCF36sEeEkBOYCPIt2gRypyM/EoOUAAcWmAxOuCQ9vKLm0qpdJwJ5gfPIIH8/M4NIVPr/jj8wzgkEMOOeSQQw4dE6KtHpxQyAkAp0RyQiGQ2oZpF/Mc2hCCJAmjJGnpBIQMaemkOcjKznHp9LRv/ubv5NBXQMkCgGZ0IodC/nojMS62gWS/n3kObQb1H54JEAJKL6QuI14F7meeQ7tDmkMGpxoogEeM+PJvcuh7Q0HSDADj20WIQyFGZQDJooikvJ95Dm0NRZLkAHACzC2QensESm019jLPoa3riA9StoAbEQdQSIVAWG/45u/k0N9DnBKJSFKvQ6mhQHOQyKtqtEAciusRJ4BarxEEIrz3HFV6xJ+LCBAY59ILqVBIF3Fr8xzaHGpZIw1QnC5CHN5BBEBILxmx1Q5EePc64gRQ1SybXGmqpEmTj/5jsSRSl2uWR4bMI+6/fnMQoPoGAFgfGjLcI44PtXONenKRIS2wcw1J97iRq3TlHnEaKA6FQLqIEzohDqgahe2qykSnNbSdeQ7tV0dY4aD7AWj1g06PuOEx4tBQSwTtN28ZomWSGWu3cI84OvQ0H9FGI2DNhRUYVlY8OhH3iENDz5XlPR60nnOdSRZ4ZXkCaF1HZDv+tjPwTuYWaOnEPeLwEFqTmZ+H5+pjc5Xals7wGHEqqBPi9VanbDW3qQiytaVAkDjtZZ5DW0HPWaMmjKZZSnelsnYianHDY8SRoZWKHe6+0fQIyyRtNNuzxvGhda8BKxfMQVozWlfwGHEGqGWNtkx2WCxrmFb1UCvcI84BPe50YVwKq0gZ6wWNwjpDZX3oHuY5tI9muVKx8/3T/HQu7jHiPNDjTleyMWwAXRux5PPtrv/mnRz6Coi83liLCYSbnYaPytDrNYPTzuY59M+hj7f8bCUCQCci5L4OW9Y7HBub59BuUDvQsqwRpCpcjm99PebgFDxGnAGyGGEj1x04CgBSnwkUIl5zvRNMpJesrc1zaHOI/s9kDjnkkEMOOeTQH0K/Adxpn/CvozwcAAAAAElFTkSuQmCC"></div>
+        <div><b>Quét QR để đăng ký</b><br><span style="color:#667085">waobarista.com/tra-sua-thuc-chien</span><br><span style="color:#667085">Hotline: 1800 64 64 17</span></div>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<section class="section alt" id="hoc-phi">
+  <div class="container">
+    <div class="secHead">
+      <div><div class="kicker">Học phí & ưu đãi</div><h2>Học phí khóa Trà Sữa Thực Chiến</h2></div>
+      <p>Học viên đăng ký qua Học viện WAO Barista. Các mức ưu đãi được hiển thị để học viên dễ chọn phương án phù hợp.</p>
+    </div>
+    <div class="priceGrid">
+      <div class="priceCard main">
+        <div class="label">Học phí tiêu chuẩn</div>
+        <div class="price">14.900.000đ</div>
+        <p style="color:#eaf2ff;margin:0">Trọn khóa 3 ngày / 6 buổi, bao gồm nội dung mô hình, mặt bằng, menu, pha chế, vận hành và tài chính.</p>
+      </div>
+      <div class="priceCard">
+        <div class="label">Early bird</div>
+        <div class="price">13.410.000đ</div>
+        <div class="save">Giảm 10%</div>
+        <p>Phù hợp học viên đăng ký sớm trước hạn ưu đãi của từng lớp.</p>
+      </div>
+      <div class="priceCard">
+        <div class="label">Học nhóm 2+ pax</div>
+        <div class="price">12.665.000đ</div>
+        <div class="save">Giảm 15%</div>
+        <p>Áp dụng cho nhóm từ 2 học viên đăng ký cùng lúc.</p>
+      </div>
+      <div class="priceCard">
+        <div class="label">Học viên cũ</div>
+        <div class="price">11.920.000đ</div>
+        <div class="save">Giảm 20%</div>
+        <p>Dành cho học viên đã từng học tại hệ sinh thái WAO / VCS theo chính sách tuyển sinh.</p>
+      </div>
+    </div>
+    <p class="priceNote">Lưu ý: các ưu đãi được trình bày theo từng nhóm chính sách; việc áp dụng và cộng dồn phụ thuộc quy định tuyển sinh tại thời điểm đăng ký.</p>
+  </div>
+</section>
+
+<section class="section alt" id="doi-tuong">
+  <div class="container">
+    <div class="secHead">
+      <div><div class="kicker">Khóa này dành cho ai?</div><h2>Học viên không cần “mơ lớn”, chỉ cần muốn làm đúng từ đầu.</h2></div>
+      <p>Dựa trên đề cương: khóa đi từ khách hàng, thị trường, mô hình kinh doanh đến mặt bằng, menu, pha chế tinh gọn, vận hành quầy bar và tài chính P&L.</p>
+    </div>
+    <div class="grid g3">
+      <div class="card solution"><h3>Người chuẩn bị mở quán</h3><p>Đang phân vân mặt bằng, menu, vốn đầu tư, giá bán và chưa biết nên bắt đầu từ đâu.</p></div>
+      <div class="card solution"><h3>Chủ quán muốn cải tiến</h3><p>Muốn tinh gọn menu, kiểm cost, giảm chờ, chuẩn hóa quầy bar và đào tạo nhân viên.</p></div>
+      <div class="card solution"><h3>Người học pha chế muốn kinh doanh</h3><p>Đã biết pha cơ bản nhưng cần hiểu mô hình, khách hàng, điểm bán và tài chính.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="secHead">
+      <div><div class="kicker">Vấn đề thật</div><h2>Quán trà sữa thường không thất bại vì thiếu công thức.</h2></div>
+      <p>Nhiều quán bắt đầu từ “món đang hot”, nhưng bỏ qua Tệp khách, mặt bằng, menu, vận hành và dòng tiền.</p>
+    </div>
+    <div class="grid g4">
+      <div class="card problem"><h3>Không rõ khách</h3><p>Không biết khách mua lúc nào, vì sao mua, nhạy giá ra sao và quay lại vì điều gì.</p></div>
+      <div class="card problem"><h3>Mặt bằng sai</h3><p>Giá thuê có vẻ rẻ nhưng thiếu traffic đúng tệp, khó nhìn thấy hoặc khó dừng xe.</p></div>
+      <div class="card problem"><h3>Menu ôm đồm</h3><p>Nhiều món nhưng không rõ món nào kéo khách, món nào tạo lời, món nào gây nghẽn line.</p></div>
+      <div class="card problem"><h3>Không biết hòa vốn</h3><p>Không biết cần bán bao nhiêu ly/ngày để trả tiền mặt bằng, lương, nguyên liệu và chi phí cố định.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="container">
+    <div class="secHead">
+      <div><div class="kicker">Đầu ra học viên</div><h2>Kết thúc khóa, bạn tự làm được gì?</h2></div>
+      <p>Phần này chuyển đề cương từ “khóa dạy gì” thành “học viên làm được gì sau khi học”.</p>
+    </div>
+    <div class="grid g3">
+      <div class="card"><h3>1. Xác định khách & mô hình</h3><ul class="check"><li>Vẽ chân dung khách hàng mục tiêu.</li><li>Phân tích đối thủ quanh khu vực.</li><li>Chọn mô hình đồ uống phù hợp.</li></ul></div>
+      <div class="card"><h3>2. Chọn mặt bằng & menu</h3><ul class="check"><li>Dùng 4T để đánh giá điểm bán.</li><li>Xây menu 15–20 món có vai trò rõ.</li><li>Biết nhóm món nào kéo khách, tạo lời, tạo nhớ.</li></ul></div>
+      <div class="card"><h3>3. Pha chế & vận hành</h3><ul class="check"><li>Pha 6 món trà sữa, 10 trà trái cây, 3 matcha.</li><li>Dùng bảng ủ trà và bảng tính cost.</li><li>Setup quầy bar, 5S, huấn luyện nhân viên.</li></ul></div>
+      <div class="card"><h3>4. Tính tài chính</h3><ul class="check"><li>Hiểu P&L: doanh thu – chi phí – lợi nhuận.</li><li>Tính điểm hòa vốn và điểm hoàn vốn.</li><li>Ước lượng gói khởi nghiệp: thiết bị, dụng cụ, nguyên liệu.</li></ul></div>
+      <div class="card"><h3>5. Ra quyết định Go / No-Go</h3><ul class="check"><li>Biết mình có nên mở không.</li><li>Biết nên sửa mô hình hay thu nhỏ.</li><li>Tránh đặt cọc mặt bằng bằng cảm giác.</li></ul></div>
+      <div class="card"><h3>6. Có bộ công cụ đi kèm</h3><ul class="check"><li>Checklist 5 yếu tố sống còn.</li><li>Form chân dung khách hàng, đối thủ, P&L.</li><li>Bảng ủ trà, bảng cost trà sữa/trà trái cây.</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="lo-trinh">
+  <div class="container">
+    <div class="secHead">
+      <div><div class="kicker">Syllabus chi tiết</div><h2>3 ngày / 6 buổi: đi từ mô hình đến ly nước và dòng tiền.</h2></div>
+      <p>Thông tin được bổ sung từ file đề cương khóa học WAO Barista.</p>
+    </div>
+    <div class="timeline">
+      <div class="dayCard"><div class="top">Ngày 1 · Buổi 1</div><div class="body"><b>Khách hàng, thị trường & mô hình</b><ul><li>Xu hướng thị trường</li><li>Persona khách hàng</li><li>Hành vi, nhu cầu, thói quen</li><li>Mô hình kinh doanh: giá trị – doanh thu – chi phí</li></ul></div></div>
+      <div class="dayCard"><div class="top">Ngày 1 · Buổi 2</div><div class="body"><b>Mặt bằng 4T & menu</b><ul><li>Điểm bán và mô hình</li><li>Tập trung</li><li>Tầm nhìn</li><li>Tiếp cận</li><li>Tính chất</li><li>Menu 15–20 món</li></ul></div></div>
+      <div class="dayCard"><div class="top">Ngày 2 · Buổi 1</div><div class="body"><b>Pha trà sữa tinh gọn</b><ul><li>Trà đen, xanh, oolong</li><li>Đánh giá trà</li><li>Phong cách đậm vị, thanh vị, Đài Loan</li><li>6 món trà sữa</li><li>Topping tinh gọn</li></ul></div></div>
+      <div class="dayCard"><div class="top">Ngày 2 · Buổi 2</div><div class="body"><b>Vị giác & trà trái cây</b><ul><li>Ngọt, chát, mặn, chua, umami</li><li>Công thức trà trái cây</li><li>10 món trà trái cây</li><li>Bảng ủ trà trái cây</li><li>Bảng cost</li></ul></div></div>
+      <div class="dayCard"><div class="top">Ngày 3 · Buổi 1</div><div class="body"><b>Matcha & vận hành</b><ul><li>3 món matcha</li><li>Menu tham khảo: cost và giá bán</li><li>Thiết kế quầy bar</li><li>Kaizen 5S</li><li>Huấn luyện nhân viên</li></ul></div></div>
+      <div class="dayCard"><div class="top">Ngày 3 · Buổi 2</div><div class="body"><b>Tài chính</b><ul><li>P&L cơ bản</li><li>Công thức hòa vốn</li><li>Điểm hoàn vốn</li><li>Gói khởi nghiệp thiết bị, dụng cụ, nguyên liệu</li></ul></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="container">
+    <div class="secHead">
+      <div><div class="kicker">Công cụ nhận được</div><h2>Không chỉ nghe giảng. Có form để làm ngay.</h2></div>
+      <p>Các công cụ này xuất hiện trực tiếp trong đề cương từng buổi học.</p>
+    </div>
+    <div class="tools">
+      <div class="tool">Checklist 5 yếu tố sống còn</div><div class="tool">Form chân dung khách hàng</div><div class="tool">Form phân tích đối thủ</div><div class="tool">Bảng ủ trà pha trà sữa</div>
+      <div class="tool">Bảng tính cost trà sữa</div><div class="tool">Bảng ủ trà trái cây</div><div class="tool">Bảng tính cost trà trái cây</div><div class="tool">Menu tham khảo</div>
+      <div class="tool">Bản vẽ công năng quầy bar</div><div class="tool">Form tài chính P&L cơ bản</div><div class="tool">Gói khởi nghiệp tham khảo</div><div class="tool">Quy tắc Kaizen 5S</div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="giang-vien">
+  <div class="container">
+    <div class="secHead">
+      <div><div class="kicker">Đội ngũ huấn luyện</div><h2>3 góc nhìn trong một khóa: pha chế, mặt bằng, vận hành chuỗi.</h2></div>
+      <p>Đây là điểm trust mạnh của khóa học: học viên không chỉ học công thức, mà học mô hình để vận hành được.</p>
+    </div>
+    <div class="grid g3">
+      <div class="card teacher"><div class="avatar">T</div><div><h3>Mr. Trung Pham</h3><small>Co-founder Barista Collective, Nhưỡng Brew-station</small><p>Chuyên gia đồ uống & vận hành quán, hơn 10 năm kinh nghiệm làm chủ quán, setup quán mới, pha chế trà và cà phê; tiên phong làn sóng specialty coffee tại Việt Nam.</p></div></div>
+      <div class="card teacher"><div class="avatar">B</div><div><h3>Mr. Nguyen Thai Binh</h3><small>Co-founder & CEO Học viện Concepts</small><p>Chuyên gia vận hành & quản trị chuỗi F&B, hơn 12 năm kinh nghiệm; từng đảm nhận vị trí quản trị cấp cao tại The Coffee Bean & Tea Leaf, TukTuk Thai Bistro, San Fu Lou.</p></div></div>
+      <div class="card teacher"><div class="avatar">M</div><div><h3>Mr. Minh Phan</h3><small>Co-founder Học viện Concepts</small><p>Chuyên gia chiến lược mặt bằng và mở rộng chuỗi, hơn 12 năm tư vấn, nghiên cứu và triển khai; tác giả sách “Đến Sahara mở quán trà đá”.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="kiem-tra">
+  <div class="container">
+    <div class="secHead">
+      <div><div class="kicker">Tương tác</div><h2>Kiểm tra nhanh: bạn đã sẵn sàng mở quán chưa?</h2></div>
+      <p>Quiz này giúp học viên tự nhận ra khoảng trống trước khi đặt cọc mặt bằng.</p>
+    </div>
+    <div class="grid g2">
+      <div class="card">
+        <div id="quizBox"></div>
+        <button class="btn dark" onclick="gradeQuiz()">Xem kết quả</button>
+        <div id="quizResult" class="result">Chọn câu trả lời rồi bấm xem kết quả.</div>
+      </div>
+      <div class="card">
+        <h3>Máy tính hòa vốn ly/ngày</h3>
+        <div class="calcBox">
+          <label>Giá bán TB / ly<input id="avgPrice" type="number" value="30000"></label>
+          <label>COGS / ly<input id="unitCost" type="number" value="10500"></label>
+          <label>Chi phí cố định / tháng<input id="fixedCost" type="number" value="65000000"></label>
+          <label>Số ngày bán / tháng<input id="days" type="number" value="30"></label>
+        </div>
+        <button class="btn dark" style="margin-top:12px" onclick="calcBEP()">Tính ngay</button>
+        <div id="bepResult" class="result">Ví dụ mặc định: giá 30.000đ, COGS 10.500đ, fixed cost 65 triệu/tháng.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="section alt" id="faq">
+  <div class="container">
+    <div class="secHead">
+      <div><div class="kicker">FAQ</div><h2>Câu hỏi thường gặp trước khi đăng ký.</h2></div>
+      <p>FAQ tập trung vào rào cản mua thật của học viên.</p>
+    </div>
+    <div class="accordion">
+      <details open><summary>Chưa biết pha chế có học được không?</summary><div class="inside">Có. Khóa đi từ nền tảng thị trường, mô hình, mặt bằng rồi mới vào pha chế tinh gọn. Người mới có thể học theo flow, người đã biết pha chế sẽ hiểu thêm cách biến công thức thành mô hình bán được.</div></details>
+      <details><summary>Khóa này có thực hành món không?</summary><div class="inside">Có. Theo đề cương, học viên thực hành 6 món trà sữa, 10 món trà trái cây và 3 món matcha, cùng bảng ủ trà và bảng tính cost.</div></details>
+      <details><summary>Khóa này khác gì lớp pha chế thông thường?</summary><div class="inside">Khóa không chỉ dạy công thức. Nội dung có khách hàng, thị trường, mô hình kinh doanh, mặt bằng 4T, menu 15–20 món, quầy bar, Kaizen 5S, P&L và điểm hòa vốn.</div></details>
+      <details><summary>Học xong có mở quán được ngay không?</summary><div class="inside">Khóa giúp bạn biết cần làm gì, tính gì và kiểm gì trước khi mở. Quyết định mở còn phụ thuộc vốn, mặt bằng, tệp khách, đội ngũ và khả năng triển khai sau khóa.</div></details>
+      <details><summary>Học phí và ưu đãi hiện tại là bao nhiêu?</summary><div class="inside">Học phí tiêu chuẩn: <b>14.900.000đ</b>. Early bird giảm 10% còn <b>13.410.000đ</b>; học nhóm từ 2 học viên giảm 15% còn <b>12.665.000đ</b>; học viên cũ giảm 20% còn <b>11.920.000đ</b>. Lịch khai giảng vui lòng đăng ký hoặc liên hệ WAO Barista qua hotline 1800 64 64 17.</div></details>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="ctaBand">
+      <div>
+        <h2>Đừng mở quán bằng cảm giác.</h2>
+        <p style="color:#eaf2ff;margin:0">Bắt đầu bằng khách hàng, mô hình, điểm bán, menu, vận hành và dòng tiền.</p>
+        <div class="admin">
+          <b>Ô chỉnh nhanh cho bộ phận tuyển sinh</b>
+          <div class="grid g3" style="margin-top:10px">
+            <label>Học phí<input id="tuition" value="14.900.000đ" placeholder="Ví dụ: 14.900.000đ"></label>
+            <label>Khai giảng<input id="startDate" placeholder="Ví dụ: 20/07/2026"></label>
+            <label>Ưu đãi<input id="promo" value="Early bird -10% · Nhóm 2+ pax -15% · Học viên cũ -20%" placeholder="Ví dụ: Early bird -10%"></label>
+          </div>
+          <button class="btn secondary" style="margin-top:10px" onclick="updateAdmin()">Cập nhật CTA trên trang</button>
+        </div>
+      </div>
+      <div style="text-align:center">
+        <div class="qr" style="width:150px;height:150px;margin:auto"><img alt="QR đăng ký" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAZoAAAGaAQAAAAAefbjOAAADCUlEQVR4nO2cTW7bMBCF36sEeEkBOYCPIt2gRypyM/EoOUAAcWmAxOuCQ9vKLm0qpdJwJ5gfPIIH8/M4NIVPr/jj8wzgkEMOOeSQQw4dE6KtHpxQyAkAp0RyQiGQ2oZpF/Mc2hCCJAmjJGnpBIQMaemkOcjKznHp9LRv/ubv5NBXQMkCgGZ0IodC/nojMS62gWS/n3kObQb1H54JEAJKL6QuI14F7meeQ7tDmkMGpxoogEeM+PJvcuh7Q0HSDADj20WIQyFGZQDJooikvJ95Dm0NRZLkAHACzC2QensESm019jLPoa3riA9StoAbEQdQSIVAWG/45u/k0N9DnBKJSFKvQ6mhQHOQyKtqtEAciusRJ4BarxEEIrz3HFV6xJ+LCBAY59ILqVBIF3Fr8xzaHGpZIw1QnC5CHN5BBEBILxmx1Q5EePc64gRQ1SybXGmqpEmTj/5jsSRSl2uWR4bMI+6/fnMQoPoGAFgfGjLcI44PtXONenKRIS2wcw1J97iRq3TlHnEaKA6FQLqIEzohDqgahe2qykSnNbSdeQ7tV0dY4aD7AWj1g06PuOEx4tBQSwTtN28ZomWSGWu3cI84OvQ0H9FGI2DNhRUYVlY8OhH3iENDz5XlPR60nnOdSRZ4ZXkCaF1HZDv+tjPwTuYWaOnEPeLwEFqTmZ+H5+pjc5Xals7wGHEqqBPi9VanbDW3qQiytaVAkDjtZZ5DW0HPWaMmjKZZSnelsnYianHDY8SRoZWKHe6+0fQIyyRtNNuzxvGhda8BKxfMQVozWlfwGHEGqGWNtkx2WCxrmFb1UCvcI84BPe50YVwKq0gZ6wWNwjpDZX3oHuY5tI9muVKx8/3T/HQu7jHiPNDjTleyMWwAXRux5PPtrv/mnRz6Coi83liLCYSbnYaPytDrNYPTzuY59M+hj7f8bCUCQCci5L4OW9Y7HBub59BuUDvQsqwRpCpcjm99PebgFDxGnAGyGGEj1x04CgBSnwkUIl5zvRNMpJesrc1zaHOI/s9kDjnkkEMOOeTQH0K/Adxpn/CvozwcAAAAAElFTkSuQmCC"></div>
+        <p id="adminCta" style="margin:12px 0;color:#eaf2ff">Học phí 14.900.000đ · Early bird -10% · Nhóm 2+ pax -15% · Học viên cũ -20%</p>
+        <a class="btn" href="https://www.waobarista.com/tra-sua-thuc-chien" target="_blank" rel="noopener">Đăng ký ngay</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <b>Học viện WAO Barista · Học viện Concepts</b>
+    <p>Địa chỉ WAO Barista: 32 Tiền Giang, phường Tân Sơn Hòa, TP.HCM · Hotline: 1800 64 64 17 · Website: www.waobarista.com</p>
+    <p>Thông điệp: Không chỉ học pha một ly trà sữa ngon, mà học cách xây một mô hình có thể sống được với nghề.</p>
+  </div>
+</footer>
+
+<div class="sticky">
+  <div class="container inner">
+    <div><b>Trà Sữa Thực Chiến</b><br><span style="color:#cbd5e1;font-size:13px">3 ngày / 6 buổi · 19 món · mô hình, mặt bằng, menu, vận hành, tài chính</span></div>
+    <a class="btn" href="https://www.waobarista.com/tra-sua-thuc-chien" target="_blank" rel="noopener">Đăng ký qua WAO</a>
+  </div>
+</div>
+
+<script>
+const quiz = [
+  {q:'Bạn đã xác định khách hàng mục tiêu cụ thể chưa?', a:['Rồi, có độ tuổi/bối cảnh mua/mức chi trả','Chưa, tôi nghĩ ai cũng uống trà sữa'], good:0},
+  {q:'Bạn có biết mặt bằng cần bán bao nhiêu ly/ngày để hòa vốn không?', a:['Có thể ước tính bằng giá bán, COGS và chi phí cố định','Chưa, thấy đông là được'], good:0},
+  {q:'Menu dự kiến của bạn có bao nhiêu món?', a:['15–20 món có vai trò rõ','Càng nhiều càng tốt'], good:0},
+  {q:'Bạn đã có cách kiểm soát cost nguyên liệu chưa?', a:['Có bảng cost và định lượng','Chưa, tính sau khi bán'], good:0}
+];
+function renderQuiz(){
+  const box=document.getElementById('quizBox');
+  box.innerHTML = quiz.map((it,i)=>`<div class="quizQ"><h3>${i+1}. ${it.q}</h3>${it.a.map((x,j)=>`<label><input type="radio" name="q${i}" value="${j}"> ${x}</label>`).join('')}<div class="feedback" id="fb${i}"></div></div>`).join('');
+}
+function gradeQuiz(){
+  let score=0;
+  quiz.forEach((it,i)=>{
+    const picked=document.querySelector(`input[name=q${i}]:checked`);
+    const fb=document.getElementById('fb'+i);
+    if(picked && Number(picked.value)===it.good){score++; fb.innerHTML='<span class="good">Tốt.</span> Đây là nền tảng đúng để đi tiếp.'}
+    else {fb.innerHTML='<span class="bad">Cần học kỹ phần này.</span> Đây là rủi ro thường gặp trước khi mở quán.'}
+  });
+  const rs=document.getElementById('quizResult');
+  if(score>=3) rs.textContent=`Bạn đạt ${score}/4. Khóa học sẽ giúp bạn hệ thống hóa và kiểm chứng mô hình trước khi mở.`;
+  else rs.textContent=`Bạn đạt ${score}/4. Nên học trước khi đặt cọc mặt bằng hoặc đầu tư thiết bị.`;
+}
+function calcBEP(){
+  const p=Number(document.getElementById('avgPrice').value||0);
+  const c=Number(document.getElementById('unitCost').value||0);
+  const f=Number(document.getElementById('fixedCost').value||0);
+  const d=Number(document.getElementById('days').value||0);
+  const cm=p-c;
+  const rs=document.getElementById('bepResult');
+  if(cm<=0 || d<=0){rs.textContent='Giá bán phải lớn hơn COGS và số ngày bán phải hợp lệ.'; return;}
+  const cups=Math.ceil(f/cm);
+  const cupsDay=Math.ceil(cups/d);
+  rs.innerHTML=`Biên đóng góp/ly: <b>${cm.toLocaleString('vi-VN')}đ</b>. Cần bán khoảng <b>${cups.toLocaleString('vi-VN')} ly/tháng</b>, tương đương <b>${cupsDay.toLocaleString('vi-VN')} ly/ngày</b> để hòa vốn.`;
+}
+function setupTabs(){
+  document.querySelectorAll('.tab').forEach(t=>t.addEventListener('click',()=>{
+    document.querySelectorAll('.tab').forEach(x=>x.classList.remove('active'));
+    document.querySelectorAll('.tabPanel').forEach(x=>x.classList.remove('active'));
+    t.classList.add('active');
+    document.getElementById(t.dataset.tab).classList.add('active');
+  }));
+}
+function updateAdmin(){
+  const tuition=document.getElementById('tuition').value.trim();
+  const startDate=document.getElementById('startDate').value.trim();
+  const promo=document.getElementById('promo').value.trim();
+  const arr=[];
+  if(tuition) arr.push('Học phí: '+tuition);
+  if(startDate) arr.push('Khai giảng: '+startDate);
+  if(promo) arr.push('Ưu đãi: '+promo);
+  document.getElementById('adminCta').textContent = arr.length ? arr.join(' · ') : 'Đăng ký qua WAO Barista · Hotline 1800 64 64 17';
+}
+document.addEventListener('DOMContentLoaded',()=>{renderQuiz();setupTabs();});
+</script>
+</body>
+</html>
